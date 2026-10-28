@@ -46,7 +46,7 @@ echo "Generating auto_brightness.desktop..."
 cat << EOF > ~/.config/autostart/auto_brightness.desktop
 [Desktop Entry]
 Type=Application
-Exec=bash -c "sleep 2 && busctl --user set-property org.gnome.SettingsDaemon.Power /org/gnome/SettingsDaemon/Power org.gnome.SettingsDaemon.Power.Screen Brightness i 80"
+Exec=bash -c "sleep 2 && busctl --user set-property org.gnome.SettingsDaemon.Power /org/gnome/SettingsDaemon/Power org.gnome.SettingsDaemon.Power.Screen Brightness i 50"
 Hidden=false
 NoDisplay=false
 X-GNOME-Autostart-enabled=true
